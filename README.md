@@ -41,7 +41,6 @@ Skills for producing full pages, sites, or UI artifacts end to end.
 
 | Skill | Description |
 | --- | --- |
-| `build-awwwards-quality-sites` | Art-directs and builds Awwwards-quality, motion-rich marketing/portfolio/landing sites — GSAP choreography, one smooth-scroll engine, optional Three.js shaders, and accessibility/performance safeguards. |
 | `landing-page-design` | End-to-end landing page system: intake questions, page structure, layout selection, conversion copywriting, SEO, and strict visual rules for typography, spacing, and motion. |
 | `web-design-engineer` | Builds or redesigns polished browser-rendered visual artifacts (pages, dashboards, prototypes, UI mockups, data viz) in HTML/CSS/JS/React, with design critique and browser-based QA. Includes a library of style recipes (Swiss, Y2K, MUJI, Stripe Press, and more). |
 
