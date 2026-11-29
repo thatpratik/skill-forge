@@ -44,6 +44,21 @@ Skills for producing full pages, sites, or UI artifacts end to end.
 | `landing-page-design` | End-to-end landing page system: intake questions, page structure, layout selection, conversion copywriting, SEO, and strict visual rules for typography, spacing, and motion. |
 | `web-design-engineer` | Builds or redesigns polished browser-rendered visual artifacts (pages, dashboards, prototypes, UI mockups, data viz) in HTML/CSS/JS/React, with design critique and browser-based QA. Includes a library of style recipes (Swiss, Y2K, MUJI, Stripe Press, and more). |
 
+### Video
+
+Skills for planning video and motion pieces before building them.
+
+| Skill | Description |
+| --- | --- |
+| `video-brief` | Writes VIDEO.md, a self-contained direction file (style, brand, palette, type, motion, audio, scene-by-scene timeline) at one of three depths — detailed, guided, or Claude's call — after a video slop review and 2–3 style frames for approval. |
+| `video-build` | Builds the video from VIDEO.md as a Remotion project with the brief's music, served as a browser preview you can play and scrub (no rendering). Verifies by measuring the live page frame by frame instead of taking screenshots. |
+
+Agent (lives in `agents/`; copy it into `.claude/agents/` or `~/.claude/agents/` to use it, since the installer only picks up skills):
+
+| Agent | Description |
+| --- | --- |
+| `video-fixer` | Sonnet agent for small edits to a built video: text, sizes, colors, timings. Never redesigns; reports every change as before → after. |
+
 ### Design direction & philosophy
 
 Reference guidance for aesthetic decisions rather than end-to-end builds.
