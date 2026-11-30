@@ -60,4 +60,4 @@ Leave the preview server running and give the user:
 - The final audit summary: frames checked, checks passed.
 - Anything still open: `[REAL … NEEDED]` placeholders, music slot left empty, deliberate exceptions kept.
 - That rendering is ready when they are (`npm run render`), not run yet.
-- For small tweaks afterwards (copy, sizes, colors, timings), the `video-fixer` agent makes them without touching the design.
+- Next step: the `video-review` skill opens a viewer for timestamped notes and approval, and renders once approved.

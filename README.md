@@ -52,6 +52,7 @@ Skills for planning video and motion pieces before building them.
 | --- | --- |
 | `video-brief` | Writes VIDEO.md, a self-contained direction file (style, brand, palette, type, motion, audio, scene-by-scene timeline) at one of three depths — detailed, guided, or Claude's call — after a video slop review and 2–3 style frames for approval. |
 | `video-build` | Builds the video from VIDEO.md as a Remotion project with the brief's music, served as a browser preview you can play and scrub (no rendering). Verifies by measuring the live page frame by frame instead of taking screenshots. |
+| `video-review` | Opens a review viewer where you leave notes pinned to exact timestamps (and spots on the frame) or approve. Sends all small fixes to `video-fixer` in one batch, handles larger changes itself, and renders the MP4 only once you approve. |
 
 Agent (lives in `agents/`; copy it into `.claude/agents/` or `~/.claude/agents/` to use it, since the installer only picks up skills):
 
